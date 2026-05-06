@@ -1,0 +1,17 @@
+0.7
+2020.2
+Oct 13 2023
+20:21:30
+/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Activation_Unit.sv,1777973200,systemVerilog,,/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Bias_Bank.sv,/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/include.v,Activation_Unit,,,../rtl,,,,,
+/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Bias_Bank.sv,1777974062,systemVerilog,,/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Global_Buffer.sv,/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/include.v,Bias_Bank,,,../rtl,,,,,
+/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Global_Buffer.sv,1777973201,systemVerilog,,/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/NPU_Top.sv,,Global_Buffer,,,../rtl,,,,,
+/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/NPU_Top.sv,1777973201,systemVerilog,,/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/PE.sv,/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/include.v,NPU_Top,,,../rtl,,,,,
+/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/PE.sv,1777977780,systemVerilog,,/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/ReLU.sv,,PE,,,../rtl,,,,,
+/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/ReLU.sv,1777973201,systemVerilog,,/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Sig_ROM.sv,,ReLU,,,../rtl,,,,,
+/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Sig_ROM.sv,1777973201,systemVerilog,,/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Systolic_Array.sv,,Sig_ROM,,,../rtl,,,,,
+/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Systolic_Array.sv,1777973201,systemVerilog,,/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Weight_Bank.sv,,Systolic_Array,,,../rtl,,,,,
+/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Weight_Bank.sv,1777974062,systemVerilog,,/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Weight_Memory.sv,/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/include.v,Weight_Bank,,,../rtl,,,,,
+/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Weight_Memory.sv,1777973202,systemVerilog,,/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/maxFinder.sv,,Weight_Memory,,,../rtl,,,,,
+/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/include.v,1777957398,verilog,,,,,,,,,,,,
+/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/maxFinder.sv,1777973202,systemVerilog,,/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/tb/TB_NPU_Top.sv,,maxFinder,,,../rtl,,,,,
+/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/tb/TB_NPU_Top.sv,1777974823,systemVerilog,,,/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/include.v,TB_NPU_Top,,,../rtl,,,,,

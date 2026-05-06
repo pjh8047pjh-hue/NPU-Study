@@ -1,0 +1,323 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/JH/Documents/NPU/ver1-initial
+vActivation_Unit
+Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z2 !s110 1777958283
+!i10b 1
+!s100 I=4Kb::4YDDiT^GN>adRe1
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I8``Ua7hmCkScb3[S4^zU[2
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+S1
+R0
+w1777957346
+8Activation_Unit.sv
+FActivation_Unit.sv
+!i122 1
+L0 10 55
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1777958282.000000
+!s107 include.v|Weight_Memory.sv|Weight_Bank.sv|TB_NPU_Top.sv|Systolic_Array.sv|Sig_ROM.sv|ReLU.sv|PE.sv|NPU_Top.sv|maxFinder.sv|Global_Buffer.sv|Bias_Bank.sv|Activation_Unit.sv|
+Z7 !s90 -sv|-work|work|Activation_Unit.sv|Bias_Bank.sv|Global_Buffer.sv|maxFinder.sv|NPU_Top.sv|PE.sv|ReLU.sv|Sig_ROM.sv|Systolic_Array.sv|TB_NPU_Top.sv|Weight_Bank.sv|Weight_Memory.sv|
+!i113 1
+Z8 o-sv -work work
+Z9 tCvgOpt 0
+n@activation_@unit
+vBias_Bank
+R1
+R2
+!i10b 1
+!s100 l^02fUEZNAF:CPj:VSVWH0
+R3
+IP2la`E?P1Hd]e1cPRS1b`3
+R4
+S1
+R0
+w1777957318
+8Bias_Bank.sv
+FBias_Bank.sv
+!i122 1
+L0 13 84
+R5
+r1
+!s85 0
+31
+R6
+Z10 !s107 include.v|Weight_Memory.sv|Weight_Bank.sv|TB_NPU_Top.sv|Systolic_Array.sv|Sig_ROM.sv|ReLU.sv|PE.sv|NPU_Top.sv|maxFinder.sv|Global_Buffer.sv|Bias_Bank.sv|Activation_Unit.sv|
+R7
+!i113 1
+R8
+R9
+n@bias_@bank
+vGlobal_Buffer
+R1
+R2
+!i10b 1
+!s100 BT>9giaAmDnebJb0TaB3Q3
+R3
+IjB4h7`BO1cFGez94k;]<]3
+R4
+S1
+R0
+w1777957367
+8Global_Buffer.sv
+FGlobal_Buffer.sv
+!i122 1
+L0 11 36
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 1
+R8
+R9
+n@global_@buffer
+vmaxFinder
+R1
+R2
+!i10b 1
+!s100 o425O2V`TFd7SMU;6_PKS3
+R3
+I@b;[hXYkZSOLBV0U<in371
+R4
+S1
+R0
+w1777957375
+8maxFinder.sv
+FmaxFinder.sv
+!i122 1
+L0 8 43
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 1
+R8
+R9
+nmax@finder
+vNPU_Top
+R1
+R2
+!i10b 1
+!s100 ^YB?V1k:O3APKAgA8X;g<3
+R3
+In;n3aE]25WTLZ=DYM>=kB0
+R4
+S1
+R0
+w1777957229
+8NPU_Top.sv
+FNPU_Top.sv
+!i122 1
+L0 21 413
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 1
+R8
+R9
+n@n@p@u_@top
+vPE
+R1
+R2
+!i10b 1
+!s100 O_f0f=o]94Kk_MD@573gL0
+R3
+IDHf?fFnZ_700<IDHdTCU71
+R4
+S1
+R0
+w1777957336
+8PE.sv
+FPE.sv
+!i122 1
+L0 9 35
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 1
+R8
+R9
+n@p@e
+vReLU
+R1
+R2
+!i10b 1
+!s100 g1PkZH?jOJ^Q@Z5dULi9G3
+R3
+IB9S5ZNTeG7m2YUNIXJF<71
+R4
+S1
+R0
+w1777957359
+8ReLU.sv
+FReLU.sv
+!i122 1
+L0 7 24
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 1
+R8
+R9
+n@re@l@u
+vSig_ROM
+R1
+R2
+!i10b 1
+!s100 akhgSJgLnDl[:MmAcGZmB2
+R3
+Ic47mQnm[D;fP6<d790Z6@1
+R4
+S1
+R0
+w1777957352
+8Sig_ROM.sv
+FSig_ROM.sv
+!i122 1
+L0 7 28
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 1
+R8
+R9
+n@sig_@r@o@m
+vSystolic_Array
+R1
+R2
+!i10b 1
+!s100 SeSg<@I_=8[DDi>CM]^An3
+R3
+I<zckc8Cd>aaGF<93:Z1c40
+R4
+S1
+R0
+w1777957329
+8Systolic_Array.sv
+FSystolic_Array.sv
+!i122 1
+L0 11 47
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 1
+R8
+R9
+n@systolic_@array
+vTB_NPU_Top
+R1
+R2
+!i10b 1
+!s100 L:1gR[;Tk6NV8ecRYm<8l2
+R3
+I_XV9m6H[`Q?J]7iAVaYER1
+R4
+S1
+R0
+w1777957175
+8TB_NPU_Top.sv
+FTB_NPU_Top.sv
+!i122 1
+L0 25 172
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 1
+R8
+R9
+n@t@b_@n@p@u_@top
+vWeight_Bank
+R1
+R2
+!i10b 1
+!s100 ]B[>7H:K_1z;PG<zY4Xc@1
+R3
+Id;?S5P405JW8ZA:h^OK6C0
+R4
+S1
+R0
+w1777957294
+8Weight_Bank.sv
+FWeight_Bank.sv
+!i122 1
+L0 12 75
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 1
+R8
+R9
+n@weight_@bank
+vWeight_Memory
+R1
+R2
+!i10b 1
+!s100 ha_mK]]ZFeN4UCTZYIIcH1
+R3
+ITnAC`3^FZd`8cPM?bB9V;3
+R4
+S1
+R0
+w1777957302
+8Weight_Memory.sv
+FWeight_Memory.sv
+!i122 1
+L0 8 38
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 1
+R8
+R9
+n@weight_@memory

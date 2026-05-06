@@ -1,0 +1,12 @@
+../rtl/Activation_Unit.sv
+../rtl/Bias_Bank.sv
+../rtl/Global_Buffer.sv
+../rtl/NPU_Top.sv
+../rtl/PE.sv
+../rtl/ReLU.sv
+../rtl/Sig_ROM.sv
+../rtl/Systolic_Array.sv
+../rtl/Weight_Bank.sv
+../rtl/Weight_Memory.sv
+../rtl/maxFinder.sv
+../tb/TB_NPU_Top.sv

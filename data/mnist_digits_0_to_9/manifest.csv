@@ -1,0 +1,11 @@
+digit,mnist_test_index,png,csv,binary_txt
+0,3,digit_0.png,digit_0.csv,digit_0_binary.txt
+1,2,digit_1.png,digit_1.csv,digit_1_binary.txt
+2,1,digit_2.png,digit_2.csv,digit_2_binary.txt
+3,18,digit_3.png,digit_3.csv,digit_3_binary.txt
+4,4,digit_4.png,digit_4.csv,digit_4_binary.txt
+5,8,digit_5.png,digit_5.csv,digit_5_binary.txt
+6,11,digit_6.png,digit_6.csv,digit_6_binary.txt
+7,0,digit_7.png,digit_7.csv,digit_7_binary.txt
+8,61,digit_8.png,digit_8.csv,digit_8_binary.txt
+9,7,digit_9.png,digit_9.csv,digit_9_binary.txt

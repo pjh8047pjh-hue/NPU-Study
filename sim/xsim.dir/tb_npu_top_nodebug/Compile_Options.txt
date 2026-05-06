@@ -1,0 +1,1 @@
+"TB_NPU_Top" -s "tb_npu_top_nodebug" 

@@ -1,0 +1,238 @@
+# Reading pref.tcl
+# vsim -gui -lib work TB_NPU_Top -do "add wave -r sim:/TB_NPU_Top/*; add wave -r sim:/TB_NPU_Top/dut/*; run -all" 
+# Start time: 14:18:12 on May 05,2026
+# Loading sv_std.std
+# Loading work.TB_NPU_Top
+# Loading work.NPU_Top
+# Loading work.Weight_Bank
+# Loading work.Bias_Bank
+# Loading work.Systolic_Array
+# Loading work.Activation_Unit
+# Loading work.Sig_ROM
+# Loading work.ReLU
+# Loading work.Global_Buffer
+# Loading work.Weight_Memory
+# Loading work.PE
+# Loading work.maxFinder
+# add wave -r sim:/TB_NPU_Top/*
+#  add wave -r sim:/TB_NPU_Top/dut/*
+#  run -all
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_0.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[0]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_1.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[1]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_2.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[2]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_3.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[3]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_4.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[4]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_5.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[5]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_6.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[6]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_7.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[7]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_8.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[8]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_9.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[9]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_10.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[10]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_11.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[11]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_12.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[12]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_13.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[13]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_14.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[14]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_15.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[15]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_16.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[16]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_17.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[17]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_18.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[18]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_19.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[19]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_20.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[20]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_21.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[21]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_22.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[22]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_23.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[23]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_24.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[24]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_25.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[25]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_26.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[26]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_27.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[27]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_28.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[28]
+# ** Warning: (vsim-7) Failed to open readmem file "b_1_29.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(34)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B1_ROM[29]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_0.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[0]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_1.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[1]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_2.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[2]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_3.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[3]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_4.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[4]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_5.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[5]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_6.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[6]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_7.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[7]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_8.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[8]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_9.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[9]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_10.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[10]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_11.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[11]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_12.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[12]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_13.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[13]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_14.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[14]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_15.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[15]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_16.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[16]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_17.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[17]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_18.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[18]
+# ** Warning: (vsim-7) Failed to open readmem file "b_2_19.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(43)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B2_ROM[19]
+# ** Warning: (vsim-7) Failed to open readmem file "b_3_0.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(52)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B3_ROM[0]
+# ** Warning: (vsim-7) Failed to open readmem file "b_3_1.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(52)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B3_ROM[1]
+# ** Warning: (vsim-7) Failed to open readmem file "b_3_2.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(52)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B3_ROM[2]
+# ** Warning: (vsim-7) Failed to open readmem file "b_3_3.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(52)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B3_ROM[3]
+# ** Warning: (vsim-7) Failed to open readmem file "b_3_4.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(52)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B3_ROM[4]
+# ** Warning: (vsim-7) Failed to open readmem file "b_3_5.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(52)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B3_ROM[5]
+# ** Warning: (vsim-7) Failed to open readmem file "b_3_6.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(52)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B3_ROM[6]
+# ** Warning: (vsim-7) Failed to open readmem file "b_3_7.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(52)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B3_ROM[7]
+# ** Warning: (vsim-7) Failed to open readmem file "b_3_8.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(52)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B3_ROM[8]
+# ** Warning: (vsim-7) Failed to open readmem file "b_3_9.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Bias_Bank.sv(52)
+#    Time: 0 ps  Iteration: 0  Region: /TB_NPU_Top/dut/bb/B3_ROM[9]
+# ** Warning: (vsim-7) Failed to open readmem file "sigContent.mif" in read mode.
+# No such file or directory. (errno = ENOENT)    : Sig_ROM.sv(19)
+#    Time: 0 ps  Iteration: 0  Instance: /TB_NPU_Top/dut/au/sig_inst
+# ** Warning: (vsim-7) Failed to open readmem file "test_data_0000.txt" in read mode.
+# No such file or directory. (errno = ENOENT)    : TB_NPU_Top.sv(75)
+#    Time: 0 ps  Iteration: 0  Instance: /TB_NPU_Top
+# 
+# ============================================================
+# [TB] Layer 1 Calculation Complete!
+# [    x    x    x    x    x    x    x    x    x    x 
+#      x    x    x    x    x    x    x    x    x    x 
+#      x    x    x    x    x    x    x    x    x    x  ]
+# ============================================================
+# 
+# 
+# ============================================================
+# [TB] Layer 2 Calculation Complete!
+# [    x    x    x    x    x    x    x    x    x    x 
+#      x    x    x    x    x    x    x    x    x    x  ]
+# ============================================================
+# 
+# 
+# ============================================================
+# [TB] Layer 3 Calculation Complete!
+# [    x    x    x    x    x    x    x    x    x    x  ]
+# ============================================================
+# 
+# ============================================================
+# [TB] Inference DONE at time 68105000
+# ------------------------------------------------------------
+# [TB] [Image 0] Result: 0 | Expected: 0
+# [TB] >>> PASS <<<
+# ============================================================
+# ** Note: $finish    : TB_NPU_Top.sv(192)
+#    Time: 68305 ns  Iteration: 1  Instance: /TB_NPU_Top
+# 1
+# Break in Module TB_NPU_Top at TB_NPU_Top.sv line 192
+# End time: 14:20:08 on May 05,2026, Elapsed time: 0:01:56
+# Errors: 0, Warnings: 62

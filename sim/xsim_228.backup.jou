@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# xsim v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:13:54 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Tue May  5 19:43:08 2026
+# Process ID: 228
+# Current directory: /media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/sim
+# Command line: xsim -mode tcl -source {xsim.dir/tb_npu_top_sim/xsim_script.tcl}
+# Log file: /media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/sim/xsim.log
+# Journal file: /media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/sim/xsim.jou
+# Running On: jh-IdeaPad-Slim-5-16IAH10, OS: Linux, CPU Frequency: 1800.000 MHz, CPU Physical cores: 14, Host memory: 24660 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_npu_top_sim/xsim_script.tcl

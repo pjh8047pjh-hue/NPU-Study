@@ -1,0 +1,1 @@
+"xsim_smoke_tb" -s "xsim_smoke_tb_sim" 

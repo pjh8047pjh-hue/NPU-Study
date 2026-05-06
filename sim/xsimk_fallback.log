@@ -1,0 +1,1755 @@
+
+(isim-gdb)
+=elaboration-done,precision="-12",dp_address="123933925593104",dp_size="176940"
+(isim-gdb)
+^running
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Loading digit_0\n"
+(isim-gdb)
+@"[TB] Expected label in file: 0\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 0 Layer 1 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"  77 "
+(isim-gdb)
+@"   8 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   2 "
+(isim-gdb)
+@" 121 "
+(isim-gdb)
+@"  27 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@" 125 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   1 "
+(isim-gdb)
+@"  14 "
+(isim-gdb)
+@"  47 "
+(isim-gdb)
+@" 126 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  66 "
+(isim-gdb)
+@"   1 "
+(isim-gdb)
+@" 100 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@" 126 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"   7 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 0 Layer 2 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 0 Layer 3 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Inference DONE for digit_0 at time 68105000\n"
+(isim-gdb)
+@"------------------------------------------------------------\n"
+(isim-gdb)
+@"[TB] [Image 0] Result: 0 | Expected: 0\n"
+(isim-gdb)
+@"[TB] >>> PASS <<<\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Loading digit_1\n"
+(isim-gdb)
+@"[TB] Expected label in file: 1\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 1 Layer 1 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@" 125 "
+(isim-gdb)
+@"  95 "
+(isim-gdb)
+@"  63 "
+(isim-gdb)
+@"  76 "
+(isim-gdb)
+@" 103 "
+(isim-gdb)
+@"  41 "
+(isim-gdb)
+@" 117 "
+(isim-gdb)
+@"   3 "
+(isim-gdb)
+@"   9 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"  94 "
+(isim-gdb)
+@"  32 "
+(isim-gdb)
+@"  23 "
+(isim-gdb)
+@"  11 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  42 "
+(isim-gdb)
+@"  93 "
+(isim-gdb)
+@"  17 "
+(isim-gdb)
+@"   4 "
+(isim-gdb)
+@"   8 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@" 124 "
+(isim-gdb)
+@" 126 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  86 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  80 "
+(isim-gdb)
+@"  67 "
+(isim-gdb)
+@"   9 "
+(isim-gdb)
+@" 115 "
+(isim-gdb)
+@"   2 "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 1 Layer 2 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 1 Layer 3 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Inference DONE for digit_1 at time 136395000\n"
+(isim-gdb)
+@"------------------------------------------------------------\n"
+(isim-gdb)
+@"[TB] [Image 0] Result: 0 | Expected: 1\n"
+(isim-gdb)
+@"[TB] >>> FAIL <<<\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Loading digit_2\n"
+(isim-gdb)
+@"[TB] Expected label in file: 2\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 2 Layer 1 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"  82 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"  35 "
+(isim-gdb)
+@" 119 "
+(isim-gdb)
+@"   2 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@" 126 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  28 "
+(isim-gdb)
+@"   2 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  29 "
+(isim-gdb)
+@" 122 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"  86 "
+(isim-gdb)
+@" 104 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"  28 "
+(isim-gdb)
+@" 118 "
+(isim-gdb)
+@"  50 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@" 122 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 2 Layer 2 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 2 Layer 3 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Inference DONE for digit_2 at time 204685000\n"
+(isim-gdb)
+@"------------------------------------------------------------\n"
+(isim-gdb)
+@"[TB] [Image 0] Result: 0 | Expected: 2\n"
+(isim-gdb)
+@"[TB] >>> FAIL <<<\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Loading digit_3\n"
+(isim-gdb)
+@"[TB] Expected label in file: 3\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 3 Layer 1 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@" 126 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  44 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 125 "
+(isim-gdb)
+@" 121 "
+(isim-gdb)
+@"  57 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"   1 "
+(isim-gdb)
+@"   1 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   1 "
+(isim-gdb)
+@" 120 "
+(isim-gdb)
+@"  72 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   6 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@" 109 "
+(isim-gdb)
+@" 126 "
+(isim-gdb)
+@"   3 "
+(isim-gdb)
+@" 124 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   6 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  82 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 3 Layer 2 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 3 Layer 3 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Inference DONE for digit_3 at time 272975000\n"
+(isim-gdb)
+@"------------------------------------------------------------\n"
+(isim-gdb)
+@"[TB] [Image 0] Result: 0 | Expected: 3\n"
+(isim-gdb)
+@"[TB] >>> FAIL <<<\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Loading digit_4\n"
+(isim-gdb)
+@"[TB] Expected label in file: 4\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 4 Layer 1 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"  17 "
+(isim-gdb)
+@"   4 "
+(isim-gdb)
+@"  90 "
+(isim-gdb)
+@"  59 "
+(isim-gdb)
+@"   1 "
+(isim-gdb)
+@"  25 "
+(isim-gdb)
+@"   4 "
+(isim-gdb)
+@"   9 "
+(isim-gdb)
+@"  98 "
+(isim-gdb)
+@"  21 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 102 "
+(isim-gdb)
+@"  23 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"  17 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   5 "
+(isim-gdb)
+@"  61 "
+(isim-gdb)
+@" 113 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 115 "
+(isim-gdb)
+@"  25 "
+(isim-gdb)
+@"   1 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"  99 "
+(isim-gdb)
+@"   2 "
+(isim-gdb)
+@" 117 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@" 102 "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 4 Layer 2 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 4 Layer 3 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Inference DONE for digit_4 at time 341265000\n"
+(isim-gdb)
+@"------------------------------------------------------------\n"
+(isim-gdb)
+@"[TB] [Image 0] Result: 0 | Expected: 4\n"
+(isim-gdb)
+@"[TB] >>> FAIL <<<\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Loading digit_5\n"
+(isim-gdb)
+@"[TB] Expected label in file: 5\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 5 Layer 1 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@" 110 "
+(isim-gdb)
+@"   3 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   5 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  75 "
+(isim-gdb)
+@"  75 "
+(isim-gdb)
+@"  83 "
+(isim-gdb)
+@" 124 "
+(isim-gdb)
+@"  92 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"  32 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  17 "
+(isim-gdb)
+@" 113 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   2 "
+(isim-gdb)
+@" 126 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  22 "
+(isim-gdb)
+@"  41 "
+(isim-gdb)
+@"  44 "
+(isim-gdb)
+@"  34 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"  32 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 5 Layer 2 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 5 Layer 3 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Inference DONE for digit_5 at time 409555000\n"
+(isim-gdb)
+@"------------------------------------------------------------\n"
+(isim-gdb)
+@"[TB] [Image 0] Result: 0 | Expected: 5\n"
+(isim-gdb)
+@"[TB] >>> FAIL <<<\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Loading digit_6\n"
+(isim-gdb)
+@"[TB] Expected label in file: 6\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 6 Layer 1 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@" 125 "
+(isim-gdb)
+@"   5 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 124 "
+(isim-gdb)
+@"   3 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  40 "
+(isim-gdb)
+@"  48 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@" 125 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 122 "
+(isim-gdb)
+@"  25 "
+(isim-gdb)
+@"   2 "
+(isim-gdb)
+@"   3 "
+(isim-gdb)
+@" 110 "
+(isim-gdb)
+@" 125 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 118 "
+(isim-gdb)
+@"  42 "
+(isim-gdb)
+@" 100 "
+(isim-gdb)
+@"  14 "
+(isim-gdb)
+@" 112 "
+(isim-gdb)
+@"  17 "
+(isim-gdb)
+@" 118 "
+(isim-gdb)
+@" 125 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 6 Layer 2 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 6 Layer 3 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Inference DONE for digit_6 at time 477845000\n"
+(isim-gdb)
+@"------------------------------------------------------------\n"
+(isim-gdb)
+@"[TB] [Image 0] Result: 0 | Expected: 6\n"
+(isim-gdb)
+@"[TB] >>> FAIL <<<\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Loading digit_7\n"
+(isim-gdb)
+@"[TB] Expected label in file: 7\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 7 Layer 1 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"  45 "
+(isim-gdb)
+@"  37 "
+(isim-gdb)
+@" 116 "
+(isim-gdb)
+@"  15 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 102 "
+(isim-gdb)
+@" 125 "
+(isim-gdb)
+@" 104 "
+(isim-gdb)
+@" 126 "
+(isim-gdb)
+@"   9 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 118 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"   2 "
+(isim-gdb)
+@"  63 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  13 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  13 "
+(isim-gdb)
+@"  57 "
+(isim-gdb)
+@"  41 "
+(isim-gdb)
+@" 111 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 108 "
+(isim-gdb)
+@"   5 "
+(isim-gdb)
+@"  11 "
+(isim-gdb)
+@"  77 "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 7 Layer 2 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 7 Layer 3 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Inference DONE for digit_7 at time 546135000\n"
+(isim-gdb)
+@"------------------------------------------------------------\n"
+(isim-gdb)
+@"[TB] [Image 0] Result: 0 | Expected: 7\n"
+(isim-gdb)
+@"[TB] >>> FAIL <<<\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Loading digit_8\n"
+(isim-gdb)
+@"[TB] Expected label in file: 8\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 8 Layer 1 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@" 110 "
+(isim-gdb)
+@"  77 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  64 "
+(isim-gdb)
+@"   2 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   9 "
+(isim-gdb)
+@" 124 "
+(isim-gdb)
+@"  80 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"  14 "
+(isim-gdb)
+@"   2 "
+(isim-gdb)
+@"   7 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   8 "
+(isim-gdb)
+@"  44 "
+(isim-gdb)
+@" 125 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   9 "
+(isim-gdb)
+@"  27 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@" 104 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" 126 "
+(isim-gdb)
+@"   9 "
+(isim-gdb)
+@"  19 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 8 Layer 2 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 8 Layer 3 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Inference DONE for digit_8 at time 614425000\n"
+(isim-gdb)
+@"------------------------------------------------------------\n"
+(isim-gdb)
+@"[TB] [Image 0] Result: 0 | Expected: 8\n"
+(isim-gdb)
+@"[TB] >>> FAIL <<<\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Loading digit_9\n"
+(isim-gdb)
+@"[TB] Expected label in file: 9\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 9 Layer 1 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@" 118 "
+(isim-gdb)
+@"  15 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  86 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  21 "
+(isim-gdb)
+@"  91 "
+(isim-gdb)
+@" 124 "
+(isim-gdb)
+@"   4 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   7 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  25 "
+(isim-gdb)
+@"   6 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   4 "
+(isim-gdb)
+@"  32 "
+(isim-gdb)
+@"  57 "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@" 124 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@"  29 "
+(isim-gdb)
+@"  13 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"   5 "
+(isim-gdb)
+@"   0 "
+(isim-gdb)
+@"  56 "
+(isim-gdb)
+@" 126 "
+(isim-gdb)
+@" 127 "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 9 Layer 2 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"\n  "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"\n============================================================\n"
+(isim-gdb)
+@"[TB] Digit 9 Layer 3 Calculation Complete!\n"
+(isim-gdb)
+@"[ "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@"   x "
+(isim-gdb)
+@" ]\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Inference DONE for digit_9 at time 682715000\n"
+(isim-gdb)
+@"------------------------------------------------------------\n"
+(isim-gdb)
+@"[TB] [Image 0] Result: 0 | Expected: 9\n"
+(isim-gdb)
+@"[TB] >>> FAIL <<<\n"
+(isim-gdb)
+@"============================================================\n\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+@"[TB] Summary: PASS=1 | FAIL=9\n"
+(isim-gdb)
+@"============================================================\n"
+(isim-gdb)
+-1*stopped,reason="finish",frame={linefile="8589934828"},now="682915000",scope="9"
+(isim-gdb)
+-1^exit
