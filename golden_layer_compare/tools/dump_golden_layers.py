@@ -17,6 +17,7 @@ INPUT_INT_WIDTH = 1
 WEIGHT_INT_WIDTH = 4
 SIGMOID_SIZE = 10
 LAYER_NEURONS = (30, 20, 10)
+LAYER_CHOICES = tuple(range(1, len(LAYER_NEURONS) + 1))
 
 
 def sigmoid(x):
@@ -208,6 +209,51 @@ def write_rtl_layers(layers, out_dir):
                 writer.writerow([idx, sum_q11, index, signed, unsigned, format(unsigned, "08b")])
 
 
+def select_layers(layer_numbers):
+    if not layer_numbers:
+        return set(LAYER_CHOICES)
+    return set(layer_numbers)
+
+
+def print_rows(header, rows, show):
+    print(",".join(header))
+    limit = len(rows) if show == 0 else min(show, len(rows))
+    for row in rows[:limit]:
+        print(",".join(str(value) for value in row))
+    if limit < len(rows):
+        print(f"... {len(rows) - limit} more")
+
+
+def print_layer_values(float_layers, rtl_layers, layer_numbers, view, show):
+    selected = select_layers(layer_numbers)
+    float_by_layer = {layer["layer"]: layer for layer in float_layers}
+    rtl_by_layer = {layer["layer"]: layer for layer in rtl_layers}
+
+    for layer_no in LAYER_CHOICES:
+        if layer_no not in selected:
+            continue
+
+        if view in ("float", "both"):
+            layer = float_by_layer[layer_no]
+            rows = [
+                (idx, f"{z_value:.12g}", f"{act_value:.12g}")
+                for idx, (z_value, act_value) in enumerate(zip(layer["z"], layer["activation"]))
+            ]
+            print(f"\n[float] layer={layer_no} count={len(rows)}")
+            print_rows(("neuron", "z", "activation"), rows, show)
+
+        if view in ("rtl", "both"):
+            layer = rtl_by_layer[layer_no]
+            rows = []
+            for idx, values in enumerate(
+                zip(layer["sum_q11"], layer["sigmoid_index"], layer["signed"], layer["unsigned"])
+            ):
+                sum_q11, index, signed, unsigned = values
+                rows.append((idx, sum_q11, index, signed, unsigned, format(unsigned, "08b")))
+            print(f"\n[rtl] layer={layer_no} count={len(rows)}")
+            print_rows(("neuron", "sum_q11", "sigmoid_index", "signed", "unsigned", "binary"), rows, show)
+
+
 def parse_args():
     parser = argparse.ArgumentParser(description="Dump per-layer golden values for the MNIST zynet model.")
     parser.add_argument("--weights", default=ROOT / "data" / "WeightsAndBiases.txt", type=Path)
@@ -218,11 +264,18 @@ def parse_args():
     parser.add_argument("--mnist-index", type=int)
     parser.add_argument("--mnist-pkl", default=ROOT / "data" / "mnist.pkl.gz", type=Path)
     parser.add_argument("--digit", type=int, default=0, help="Use data/mnist_digits_0_to_9/digit_N.csv")
+    parser.add_argument("--print-layers", action="store_true", help="Print selected layer values to stdout.")
+    parser.add_argument("--layer", type=int, choices=LAYER_CHOICES, action="append", help="Layer to print. Repeatable.")
+    parser.add_argument("--view", choices=("float", "rtl", "both"), default="both", help="Layer value view to print.")
+    parser.add_argument("--show", type=int, default=0, help="Rows per printed layer. Use 0 to show all rows.")
     return parser.parse_args()
 
 
 def main():
     args = parse_args()
+    if args.show < 0:
+        raise SystemExit("--show must be 0 or greater")
+
     args.out_dir.mkdir(parents=True, exist_ok=True)
 
     label = None
@@ -245,6 +298,9 @@ def main():
 
     write_float_layers(float_layers, args.out_dir)
     write_rtl_layers(rtl_layers, args.out_dir)
+
+    if args.print_layers:
+        print_layer_values(float_layers, rtl_layers, args.layer, args.view, args.show)
 
     summary = {
         "label": label,

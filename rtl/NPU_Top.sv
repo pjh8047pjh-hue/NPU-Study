@@ -218,7 +218,7 @@ module NPU_Top #(
                     // Weight_Memory read가 동기식이라 k_cnt==0에서는 pe_en을 끄고 한 cycle 정렬한다.
                     pe_rst <= 0;
                     if (k_cnt == 0) pe_en <= 0;
-                    else if (k_cnt <= cur_input_len) pe_en <= 1;
+                    else if (k_cnt < cur_input_len) pe_en <= 1;
                     else pe_en <= 0;
                     
                     sys_row_in <= input_pixels;
@@ -273,7 +273,7 @@ module NPU_Top #(
                     // buf_r_data[0:3]은 image lane 0~3의 같은 k_cnt neuron 값을 의미한다.
                     pe_rst <= 0;
                     if (k_cnt == 0) pe_en <= 0;
-                    else if (k_cnt <= cur_input_len) pe_en <= 1;
+                    else if (k_cnt < cur_input_len) pe_en <= 1;
                     else pe_en <= 0;
 
                     sys_row_in <= {buf_r_data[3], buf_r_data[2], buf_r_data[1], buf_r_data[0]};
@@ -326,7 +326,7 @@ module NPU_Top #(
                     // Layer3 MAC. 입력은 Global_Buffer에 저장된 Layer2 activation이다.
                     pe_rst <= 0;
                     if (k_cnt == 0) pe_en <= 0;
-                    else if (k_cnt <= cur_input_len) pe_en <= 1;
+                    else if (k_cnt < cur_input_len) pe_en <= 1;
                     else pe_en <= 0;
 
                     sys_row_in <= {buf_r_data[3], buf_r_data[2], buf_r_data[1], buf_r_data[0]};

@@ -37,6 +37,24 @@ The `*_float.csv` files are Python floating-point golden values from
 computed from the copied RTL `.mif` files and `sigContent.mif`, so these are the
 better reference for Verilog/NPU integer layer dumps.
 
+## Inspect Golden Layer Values
+
+To print the Python golden model layer values directly while generating the
+dump files:
+
+```bash
+python3 tools/dump_golden_layers.py --digit 0 --print-layers --view float
+```
+
+Print a specific layer, including both floating-point and RTL-style fixed-point
+golden values:
+
+```bash
+python3 tools/dump_golden_layers.py --digit 0 --print-layers --layer 2 --view both
+```
+
+Use `--show N` to limit rows per layer, or `--show 0` to print every neuron.
+
 ## Compare A Target Vector
 
 Put a target layer vector in `dumps/target/layer1.txt`, then run:

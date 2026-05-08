@@ -1,24 +1,24 @@
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Activation_Unit.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/User/Documents/NPU/NPU-Study/rtl/Activation_Unit.sv" into library work
 INFO: [VRFC 10-311] analyzing module Activation_Unit
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Bias_Bank.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/User/Documents/NPU/NPU-Study/rtl/Bias_Bank.sv" into library work
 INFO: [VRFC 10-311] analyzing module Bias_Bank
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Global_Buffer.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/User/Documents/NPU/NPU-Study/rtl/Global_Buffer.sv" into library work
 INFO: [VRFC 10-311] analyzing module Global_Buffer
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/NPU_Top.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/User/Documents/NPU/NPU-Study/rtl/NPU_Top.sv" into library work
 INFO: [VRFC 10-311] analyzing module NPU_Top
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/PE.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/User/Documents/NPU/NPU-Study/rtl/PE.sv" into library work
 INFO: [VRFC 10-311] analyzing module PE
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/ReLU.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/User/Documents/NPU/NPU-Study/rtl/ReLU.sv" into library work
 INFO: [VRFC 10-311] analyzing module ReLU
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Sig_ROM.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/User/Documents/NPU/NPU-Study/rtl/Sig_ROM.sv" into library work
 INFO: [VRFC 10-311] analyzing module Sig_ROM
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Systolic_Array.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/User/Documents/NPU/NPU-Study/rtl/Systolic_Array.sv" into library work
 INFO: [VRFC 10-311] analyzing module Systolic_Array
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Weight_Bank.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/User/Documents/NPU/NPU-Study/rtl/Weight_Bank.sv" into library work
 INFO: [VRFC 10-311] analyzing module Weight_Bank
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/Weight_Memory.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/User/Documents/NPU/NPU-Study/rtl/Weight_Memory.sv" into library work
 INFO: [VRFC 10-311] analyzing module Weight_Memory
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/rtl/maxFinder.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/User/Documents/NPU/NPU-Study/rtl/maxFinder.sv" into library work
 INFO: [VRFC 10-311] analyzing module maxFinder
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/tb/TB_NPU_Top.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/User/Documents/NPU/NPU-Study/tb/TB_NPU_Top.sv" into library work
 INFO: [VRFC 10-311] analyzing module TB_NPU_Top

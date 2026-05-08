@@ -21,7 +21,7 @@ module Activation_Unit #(
     wire [2*dataWidth:0] bias_add_res;
     reg [2*dataWidth-1:0] sum_saturated;
     
-    // Bias_Bank가 bias를 sign-extend해서 주므로 signed add를 사용한다.
+    // Bias_Bank가 accumulator scale로 left-shift padding한 bias를 주므로 signed add를 사용한다.
     assign bias_add_res = $signed(psum_in) + $signed(bias_in);
     
     always @(*) begin

@@ -1,7 +1,7 @@
-Running: xsim.dir/tb_npu_top_sim/xsimk
+Running: xsim.dir/tb_npu_top_sim/xsimk.exe -simmode gui -wdb tb_npu_top_sim.wdb -simrunnum 0 -socket 57977
 Design successfully loaded
-Design Loading Memory Usage: 22260 KB (Peak: 22636 KB)
-Design Loading CPU Usage: 0 ms
+Design Loading Memory Usage: 9812 KB (Peak: 9812 KB)
+Design Loading CPU Usage: 15 ms
 Simulation completed
-Simulation Memory Usage: 100352 KB (Peak: 161528 KB)
-Simulation CPU Usage: 410 ms
+Simulation Memory Usage: 19088 KB (Peak: 19088 KB)
+Simulation CPU Usage: 1156 ms

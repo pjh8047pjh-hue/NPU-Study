@@ -59,13 +59,13 @@ module Bias_Bank #(
     end
     
     always @(posedge clk) begin
-        // 선택된 4개 bias를 sign-extend한 뒤 packed bus로 등록한다.
-        // NPU_Top의 bias_unpacked[j] slicing 순서와 맞춘다.
-        b_out_packed <= { 
-            {dataWidth{sel_b[3][dataWidth-1]}}, sel_b[3],
-            {dataWidth{sel_b[2][dataWidth-1]}}, sel_b[2],
-            {dataWidth{sel_b[1][dataWidth-1]}}, sel_b[1],
-            {dataWidth{sel_b[0][dataWidth-1]}}, sel_b[0]
+        // 선택된 4개 bias를 accumulator와 같은 fixed-point scale에 맞춘다.
+        // reference neuron의 {bias[7:0], 8'b0} 방식과 동일하다.
+        b_out_packed <= {
+            sel_b[3], {dataWidth{1'b0}},
+            sel_b[2], {dataWidth{1'b0}},
+            sel_b[1], {dataWidth{1'b0}},
+            sel_b[0], {dataWidth{1'b0}}
         };
     end
 

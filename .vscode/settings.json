@@ -1,0 +1,7 @@
+{
+  "terminal.integrated.cwd": "${workspaceFolder}",
+  "terminal.integrated.env.windows": {
+    "XILINX_VIVADO": "C:\\Xilinx\\Vivado\\2023.2",
+    "PATH": "C:\\Xilinx\\Vivado\\2023.2\\bin;${env:PATH}"
+  }
+}

@@ -1,14 +1,68 @@
 #-----------------------------------------------------------
 # xsim v2023.2 (64-bit)
-# SW Build 4029153 on Fri Oct 13 20:13:54 MDT 2023
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
 # IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
 # SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
-# Start of session at: Tue May  5 21:59:05 2026
-# Process ID: 223
-# Current directory: /media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/sim
-# Command line: xsim -mode tcl -source {xsim.dir/tb_npu_top_sim/xsim_script.tcl}
-# Log file: /media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/sim/xsim.log
-# Journal file: /media/jh/FE843F48843F0327/Users/JH/Documents/NPU/ver1-initial/sim/xsim.jou
-# Running On: jh-IdeaPad-Slim-5-16IAH10, OS: Linux, CPU Frequency: 1725.835 MHz, CPU Physical cores: 14, Host memory: 24660 MB
+# Start of session at: Wed May  6 18:49:53 2026
+# Process ID: 9276
+# Current directory: C:/Users/User/Documents/NPU/NPU-Study/sim
+# Command line: xsim.exe -source {xsim.dir/tb_npu_top_sim/xsim_script.tcl}
+# Log file: C:/Users/User/Documents/NPU/NPU-Study/sim/xsim.log
+# Journal file: C:/Users/User/Documents/NPU/NPU-Study/sim\xsim.jou
+# Running On: DESKTOP-PMQ3QCF, OS: Windows, CPU Frequency: 3418 MHz, CPU Physical cores: 4, Host memory: 17016 MB
 #-----------------------------------------------------------
+start_gui
 source xsim.dir/tb_npu_top_sim/xsim_script.tcl
+source gui_wave.tcl
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/current_digit}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/state}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/cur_layer_num}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/group_cnt}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/k_cnt}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/write_seq_cnt}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/pe_res_unpacked}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/bb/sel_b}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/bb/b_out_packed}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/bias_unpacked}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/au_in_psum}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/au_in_bias}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/au/bias_add_res}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/au/sum_saturated}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/buf_w_addr}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/buf_w_data}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/buf_wen}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/buf_r_addr}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/buf_r_data}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/sys_row_in}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/gb/mem}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/gb/mem[10]}} {{/TB_NPU_Top/dut/gb/mem[9]}} {{/TB_NPU_Top/dut/gb/mem[8]}} {{/TB_NPU_Top/dut/gb/mem[7]}} {{/TB_NPU_Top/dut/gb/mem[6]}} {{/TB_NPU_Top/dut/gb/mem[5]}} {{/TB_NPU_Top/dut/gb/mem[4]}} {{/TB_NPU_Top/dut/gb/mem[3]}} {{/TB_NPU_Top/dut/gb/mem[2]}} {{/TB_NPU_Top/dut/gb/mem[1]}} {{/TB_NPU_Top/dut/gb/mem[0]}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/gb/r_addr_0}} 
+current_wave_config {Untitled 1}
+add_wave {{/TB_NPU_Top/dut/gb/r_data_0}} 
+save_wave_config {C:/Users/User/Documents/NPU/NPU-Study/sim/tb_npu_top_sim.wcfg}
+add_files -fileset sim_1 -norecurse C:/Users/User/Documents/NPU/NPU-Study/sim/tb_npu_top_sim.wcfg
+set_property xsim.view C:/Users/User/Documents/NPU/NPU-Study/sim/tb_npu_top_sim.wcfg [get_filesets sim_1]
+close_sim
